@@ -45,4 +45,5 @@ Created At: [2025-09-12T16:10:01Z]
 Activity Type: CreateEvent
 Repo Name: octocat/Test-Repo
 
-👑 Written for practice with APIs, JSON, and File I/O in Python.
+Written for practice with APIs, JSON, and File I/O in Python.
+https://roadmap.sh/projects/github-user-activity
