@@ -45,6 +45,7 @@ except (json.JSONDecodeError, FileNotFoundError):
     cached_events = []
 
 #loop and display activities
+#Read thru github apidocs to know how they named their fields
 for activity in activities:
     activity_type = activity.get("type", "Unknown event")
     repo_name = activity.get("repo", {}).get("name", "No repo found")
